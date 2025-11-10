@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Button?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.formscan.controller.AccueilController"
+      spacing="20" alignment="CENTER" prefWidth="400" prefHeight="250">
+
+    <Label text="Bienvenue sur FormScan !" style="-fx-font-size: 18px;" />
+
+    <Button fx:id="boutonListe" text="Ajouter à la liste des inscrits"
+            onAction="#allerVersListe" />
+
+    <!-- Nouveau bouton -->
+    <Button text="Voir la liste complète" onAction="#ouvrirListeInscrits" />
+
+</VBox>

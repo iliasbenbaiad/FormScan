@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.Insets?>
+
+<GridPane xmlns="http://javafx.com/javafx"
+          xmlns:fx="http://javafx.com/fxml"
+          fx:controller="com.formscan.controller.FormulaireInscritController"
+          hgap="10" vgap="10">
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <!-- Ligne 1 : Nom -->
+    <Label text="Nom :" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+    <TextField fx:id="champNom" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+    <!-- Ligne 2 : Prénom -->
+    <Label text="Prénom :" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+    <TextField fx:id="champPrenom" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+    <!-- Ligne 3 : Email -->
+    <Label text="Email :" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+    <TextField fx:id="champEmail" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+    <!-- Ligne 4 : Téléphone -->
+    <Label text="Téléphone :" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+    <TextField fx:id="champTelephone" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+    <!-- Ligne 5 : Date de naissance -->
+    <Label text="Date de naissance :" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+    <DatePicker fx:id="champNaissance" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+
+    <!-- Ligne 6 : Boutons -->
+    <Button text="Valider" onAction="#onValider" GridPane.rowIndex="5" GridPane.columnIndex="0"/>
+    <Button text="Annuler" onAction="#onAnnuler" GridPane.rowIndex="5" GridPane.columnIndex="1"/>
+</GridPane>

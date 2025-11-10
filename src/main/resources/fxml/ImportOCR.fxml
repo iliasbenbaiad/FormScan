@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.formscan.controller.ImportOCRController"
+      alignment="CENTER"
+      spacing="20"
+      prefWidth="600"
+      prefHeight="400">
+
+    <!-- Bouton pour charger une image -->
+    <Button fx:id="btnCharger" text="Charger une image" onAction="#onChargerImage"/>
+
+    <!-- Zone texte pour afficher OCR brut -->
+    <TextArea fx:id="zoneTexte" wrapText="true" editable="false" prefRowCount="15" />
+
+    <!-- Bouton pour passer au formulaire -->
+    <Button text="Continuer" onAction="#onContinuer"/>
+
+</VBox>

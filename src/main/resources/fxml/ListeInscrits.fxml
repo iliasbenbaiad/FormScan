@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.formscan.controller.ListeInscritsController">
+
+    <center>
+        <TableView fx:id="tableInscrits" prefWidth="700">
+            <columns>
+                <TableColumn fx:id="colNom" text="Nom" prefWidth="100"/>
+                <TableColumn fx:id="colPrenom" text="Prénom" prefWidth="100"/>
+                <TableColumn fx:id="colEmail" text="Email" prefWidth="150"/>
+                <TableColumn fx:id="colTelephone" text="Téléphone" prefWidth="120"/>
+                <TableColumn fx:id="colDateNaissance" text="Date de naissance" prefWidth="130"/>
+                <TableColumn fx:id="colModifier" text="Modifier" prefWidth="80"/>
+                <TableColumn fx:id="colSupprimer" text="Supprimer" prefWidth="80"/>
+            </columns>
+        </TableView>
+    </center>
+
+    <bottom>
+        <Button text="Retour" onAction="#onRetour" maxWidth="Infinity"/>
+    </bottom>
+
+</BorderPane>
